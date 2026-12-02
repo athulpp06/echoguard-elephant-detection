@@ -1,0 +1,26 @@
+# Data & generated spectrograms (keep data/README.md tracked)
+data/*
+!data/README.md
+processed_spectrograms/
+
+# Environment & secrets
+.env
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temporary artifacts
+temp.png
+temp_eval.png
